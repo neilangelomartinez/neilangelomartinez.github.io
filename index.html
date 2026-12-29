@@ -1,655 +1,134 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Neil Martinez, Media Buyer and Marketing VA</title>
-  <meta name="description" content="Neil Martinez, a data-analyst-turned-Meta-ads media buyer. I run my own profitable eCommerce brand (5.12x best-month ROAS) and Click-to-Messenger campaigns for aesthetic clinics, and build AI-made ad creative, landing pages, and dashboards." />
-  <meta name="author" content="Neil Angelo Martinez" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Neil Martinez, Media Buyer and Marketing VA" />
-  <meta property="og:description" content="Data-analyst-turned-media-buyer who turns ad spend into profit, with AI-made creative, landing pages, and dashboards." />
-  <meta property="og:url" content="https://neilangelomartinez.github.io/" />
-  <meta property="og:image" content="https://neilangelomartinez.github.io/assets/images/og.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://neilangelomartinez.github.io/assets/images/og.png" />
-
-  <!-- Favicon: blue dot on the void (Nothing motif) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%232563eb'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png" />
-
-  <!-- Fonts: Space Grotesk · Space Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-
-  <!-- ?v= is bumped on each redesign stage so QA never sees a cached stylesheet -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=8" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Neil Martinez — AI-Powered Marketer &amp; AI Builder</title>
+  <meta name="description" content="Neil Martinez is a performance marketer and former data analyst in the Philippines. Explore his campaigns, AI creative work and open-source tools for marketers.">
+  <meta name="theme-color" content="#0c1010">
+  <meta property="og:title" content="Neil Martinez — AI-Powered Marketer &amp; AI Builder">
+  <meta property="og:image" content="https://neilangelomartinez.github.io/assets/images/neil-hero.webp">
+  <meta property="og:description" content="From campaign performance to creative production. Explore my tools, data projects and marketing case studies.">
+  <link rel="canonical" href="https://neilangelomartinez.github.io/">
+  <link rel="icon" href="assets/images/nm.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css?v=2027">
+  <script defer src="assets/js/script.js?v=2027"></script>
 </head>
-
-<body>
-<!-- =====================================================================
-     Every figure on this page is verifiable: it is either already-published
-     or legible in one of the Ads Manager screenshots under assets/images/.
-     Do not add a metric without a source. CPA and CTR are deliberately
-     absent because no source for them exists.
-
-     Assets: portrait ..... assets/images/neil-hero.webp
-             case shots ... assets/images/case-*.{webp,jpg} (clients redacted)
-             ad creative .. assets/images/ad-*.jpg (.adshow carousel)
-     See style-guide.md for the design system.
-     ===================================================================== -->
-
-  <div class="scrollbar" data-scrollbar></div>
-
-  <!-- ============================ NAV ============================ -->
-  <header class="nav" id="top">
-    <a class="nav__brand" href="#top">NEIL<b>.</b>MARTINEZ</a>
-
-    <nav class="nav__links" aria-label="Primary">
-      <a href="#work">Case Studies</a>
-      <a href="#process">Process</a>
-      <a href="#services">Services</a>
-      <a href="#skills">Tools</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <div class="nav__tools">
-      <span class="status-pill"><span class="dot"></span>Available for work</span>
-      <button class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">
-        <svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
-        <svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>
-      </button>
-      <button class="nav__burger" data-burger aria-label="Open menu">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="#top"><img width="36" height="36" src="assets/images/nm.svg" alt="">Neil Martinez</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#work">Work</a><a href="#tools">Open source</a><a href="#about">About</a>
+  </nav>
+  <a class="contact-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="intro">
+      <div class="label"><i></i> Neil Martinez &nbsp; / &nbsp; Philippines</div>
+      <h1 id="title" aria-label="AI-Powered Marketer &amp; AI Builder">AI-Powered<br>Marketer <em>&amp;</em><br><em>AI Builder</em></h1>
+      <p>I run paid campaigns, make AI-generated ads and build tools that help marketers catch mistakes before launch.</p>
+      <div class="links"><a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="textlink" href="https://github.com/neilangelomartinez">GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
-  </header>
-
-  <main>
-    <!-- ============================ HERO ============================ -->
-    <section class="hero">
-      <div class="wrap hero__inner">
-        <div class="hero__text">
-          <p class="hero__eyebrow">Meta Ads &amp; Marketing Analytics</p>
-          <h1 class="hero__title">Performance Marketing Specialist</h1>
-          <p class="hero__sub">
-            I help eCommerce businesses scale profitably through paid advertising, CRO, and
-            marketing analytics. I came into media buying from two years in data analytics, so every
-            optimization decision starts with the numbers.
-          </p>
-          <div class="hero__cta">
-            <a class="btn btn--primary" href="mailto:neilangelomartinez@gmail.com">Email me <span class="arw">↗</span></a>
-            <a class="btn" href="https://drive.google.com/file/d/1ukwgBs5nPKJeJg_sbQviEwwuu7FX-N4s/view?usp=sharing" target="_blank" rel="noopener">View résumé <span class="arw">↗</span></a>
-          </div>
-        </div>
-
-        <div class="hero__media">
-          <img class="hero__portrait" src="./assets/images/neil-hero.webp"
-               alt="Neil Angelo Martinez" width="660" height="796" />
-        </div>
-
-        <div class="kpi-grid" aria-label="Key results">
-          <div class="kpi">
-            <div class="kpi__num"><span class="u">&#8369;</span><span data-to="2.28" data-decimals="2">0.00</span><span class="u">M</span></div>
-            <div class="kpi__label">Ad spend managed</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi__num"><span data-to="38" data-decimals="0">0</span><span class="u">K+</span></div>
-            <div class="kpi__label">Conversations &amp; sales</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi__num"><span data-to="5.12" data-decimals="2">0.00</span><span class="u">x</span></div>
-            <div class="kpi__label">Best month ROAS</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi__num"><span data-to="60" data-decimals="0">0</span><span class="u">%</span></div>
-            <div class="kpi__label">Profit margin, best 6 months</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi__num"><span class="u">&#8369;</span><span data-to="22.70" data-decimals="2">0.00</span></div>
-            <div class="kpi__label">Avg cost per conversation</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ WORK / CASE STUDIES ============================ -->
-    <section class="section" id="work">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">01 / SELECTED WORK</p>
-          <h2>Handled ad accounts &amp; results</h2>
-        </div>
-
-        <article class="case reveal">
-          <div class="case__head">
-            <div>
-              <h3 class="case__title">My own brand: profitable from scratch</h3>
-              <p class="case__overview">Owner · Remote Philippines · since Jan 2025</p>
-            </div>
-            <span class="case__badge">Owner · eCommerce · PH</span>
-          </div>
-          <dl class="case__narrative">
-            <div class="cn-row"><dt>Challenge</dt><dd>Build and grow my own brand at a profit, owning every part from strategy to creative to tracking.</dd></div>
-            <div class="cn-row"><dt>Strategy</dt><dd>Run it as a testing ground where profit, not ROAS, is the scoreboard, since owning the P&amp;L meant I could see what a given return actually banked.</dd></div>
-            <div class="cn-row"><dt>Execution</dt><dd>Run all the ads myself: testing creative, building campaigns, scaling, and tracking results. One 6-month stretch held a 2.98x ROAS at a 60% profit margin.</dd></div>
-          </dl>
-          <div class="metric-grid">
-            <div class="metric"><div class="metric__v">&#8369;1.44M</div><div class="metric__k">Total spend</div></div>
-            <div class="metric"><div class="metric__v">&#8369;3.34M</div><div class="metric__k">Total sales</div></div>
-            <div class="metric"><div class="metric__v">2.31x</div><div class="metric__k">Average ROAS</div></div>
-            <div class="metric metric--win"><div class="metric__v">5.12x</div><div class="metric__k">Best month</div></div>
-            <div class="metric"><div class="metric__v">1,852</div><div class="metric__k">Sales</div></div>
-          </div>
-          <div class="shot">
-            <a class="browser__img" href="./assets/images/case-ownbrand.webp" target="_blank" rel="noopener"><img src="./assets/images/case-ownbrand.webp" alt="Meta Ads Manager report, client name redacted" loading="lazy" /></a>
-            <p class="shot__cap">2.31x avg / 5.12x best ROAS · ₱1.44M spend · 1,852 sales · name redacted · tap to enlarge</p>
-          </div>
-          <dl class="case__learning">
-            <dt>Key learning</dt>
-            <dd>Owning the P&amp;L changed which number I optimized for. A 2.31x average that clears a 60% margin is a better business than a higher ROAS on a thinner one, and I would not have seen that running someone else&rsquo;s account.</dd>
-          </dl>
-        </article>
-
-        <article class="case reveal">
-          <div class="case__head">
-            <div>
-              <h3 class="case__title">PH aesthetic clinic: booking inquiries at scale</h3>
-              <p class="case__overview">Media Buyer · Remote Philippines · since Jan 2026</p>
-            </div>
-            <span class="case__badge">Click-to-Messenger · Sales</span>
-          </div>
-          <dl class="case__narrative">
-            <div class="cn-row"><dt>Challenge</dt><dd>Fill the clinic&rsquo;s calendar with booking inquiries at a predictable cost per conversation.</dd></div>
-            <div class="cn-row"><dt>Strategy</dt><dd>Send traffic to Messenger rather than a lead form, so inquiries land in the channel the clinic&rsquo;s team already answers from.</dd></div>
-            <div class="cn-row"><dt>Execution</dt><dd>Run sales-focused Click-to-Messenger campaigns and track cost per conversation month over month, refreshing creative as frequency climbs.</dd></div>
-          </dl>
-          <div class="metric-grid">
-            <div class="metric"><div class="metric__v">&#8369;656,692</div><div class="metric__k">Total spend</div></div>
-            <div class="metric"><div class="metric__v">28,696</div><div class="metric__k">Conversations</div></div>
-            <div class="metric metric--win"><div class="metric__v">&#8369;22.88</div><div class="metric__k">Cost per result</div></div>
-            <div class="metric"><div class="metric__v">7.66M</div><div class="metric__k">Impressions</div></div>
-            <div class="metric"><div class="metric__v">1.92M</div><div class="metric__k">Reach</div></div>
-            <div class="metric"><div class="metric__v">3.99</div><div class="metric__k">Frequency</div></div>
-          </div>
-          <div class="shot">
-            <a class="browser__img" href="./assets/images/case-clinic-aesthetic.jpg" target="_blank" rel="noopener"><img src="./assets/images/case-clinic-aesthetic.jpg" alt="Meta Ads Manager report, client name redacted" loading="lazy" /></a>
-            <p class="shot__cap">28,696 conversations · ₱22.88 cost per result · ₱656,692 spend · client redacted · tap to enlarge</p>
-          </div>
-          <dl class="case__learning">
-            <dt>Key learning</dt>
-            <dd>Frequency is the number I watch on a local account. At 3.99 against 1.92M reach the audience is close to saturated, and that is the point to refresh creative or widen targeting rather than push more budget through the same ads.</dd>
-          </dl>
-        </article>
-
-        <article class="case reveal">
-          <div class="case__head">
-            <div>
-              <h3 class="case__title">PH eyebrow &amp; aesthetic clinic: engagement-led inquiries</h3>
-              <p class="case__overview">Media Buyer · Remote Philippines · since Jan 2026</p>
-            </div>
-            <span class="case__badge">Click-to-Messenger · Engagement</span>
-          </div>
-          <dl class="case__narrative">
-            <div class="cn-row"><dt>Challenge</dt><dd>Hit the same inquiry-volume goal on a much smaller monthly budget.</dd></div>
-            <div class="cn-row"><dt>Strategy</dt><dd>Optimize for engagement and watch cost per link click as the early signal, since a small budget gives less room to recover from a bad week.</dd></div>
-            <div class="cn-row"><dt>Execution</dt><dd>Run Click-to-Messenger campaigns for booking inquiries, holding a &#8369;9.12 average cost per link click across 20,160 clicks.</dd></div>
-          </dl>
-          <div class="metric-grid">
-            <div class="metric"><div class="metric__v">&#8369;183,896</div><div class="metric__k">Total spend</div></div>
-            <div class="metric"><div class="metric__v">8,332</div><div class="metric__k">Conversations</div></div>
-            <div class="metric metric--win"><div class="metric__v">&#8369;22.07</div><div class="metric__k">Cost per result</div></div>
-            <div class="metric"><div class="metric__v">1.36M</div><div class="metric__k">Impressions</div></div>
-            <div class="metric"><div class="metric__v">20,160</div><div class="metric__k">Link clicks</div></div>
-            <div class="metric"><div class="metric__v">&#8369;9.12</div><div class="metric__k">Cost per click</div></div>
-          </div>
-          <div class="shot">
-            <a class="browser__img" href="./assets/images/case-clinic-eyebrow.jpg" target="_blank" rel="noopener"><img src="./assets/images/case-clinic-eyebrow.jpg" alt="Meta Ads Manager report, client name redacted" loading="lazy" /></a>
-            <p class="shot__cap">8,332 conversations · ₱22.07 cost per result · ₱183,896 spend · client redacted · tap to enlarge</p>
-          </div>
-          <dl class="case__learning">
-            <dt>Key learning</dt>
-            <dd>A smaller budget did not mean a worse cost per conversation. This account landed within &#8369;1 of the larger clinic&rsquo;s cost per result, which says the offer and the creative were doing more work than the budget was.</dd>
-          </dl>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============================ PROCESS ============================ -->
-    <section class="section" id="process">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">02 / PROCESS</p>
-          <h2>How I run an account</h2>
-        </div>
-        <div class="process reveal stagger">
-          <div class="pstep">
-            <p class="pstep__n">01</p>
-            <h3 class="pstep__h">Audit</h3>
-            <p class="pstep__p">Read the account before touching it: what&rsquo;s spending, what&rsquo;s converting, and what&rsquo;s quietly drifting.</p>
-          </div>
-          <div class="pstep">
-            <p class="pstep__n">02</p>
-            <h3 class="pstep__h">Research</h3>
-            <p class="pstep__p">Offer, audience, and competitor angles, so the first creative is a hypothesis rather than a guess.</p>
-          </div>
-          <div class="pstep">
-            <p class="pstep__n">03</p>
-            <h3 class="pstep__h">Campaign Structure</h3>
-            <p class="pstep__p">ABO or CBO chosen for the testing question in front of me, not out of habit.</p>
-          </div>
-          <div class="pstep">
-            <p class="pstep__n">04</p>
-            <h3 class="pstep__h">Creative Testing</h3>
-            <p class="pstep__p">Several distinct angles into cold audiences, and the market picks the winner.</p>
-          </div>
-          <div class="pstep">
-            <p class="pstep__n">05</p>
-            <h3 class="pstep__h">Optimization</h3>
-            <p class="pstep__p">Daily reads against the target metric, cutting and scaling on evidence instead of on a single day.</p>
-          </div>
-          <div class="pstep">
-            <p class="pstep__n">06</p>
-            <h3 class="pstep__h">Scaling</h3>
-            <p class="pstep__p">More budget where the math holds, not where the ROAS looked good yesterday.</p>
-          </div>
-          <div class="pstep">
-            <p class="pstep__n">07</p>
-            <h3 class="pstep__h">Reporting</h3>
-            <p class="pstep__p">A clear weekly view, often a live dashboard, of CPL, ROAS, and creative performance.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ HOW I THINK ============================ -->
-    <section class="section" id="thinking">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">03 / PHILOSOPHY</p>
-          <h2>How I think</h2>
-        </div>
-        <div class="principles reveal stagger">
-          <div class="principle">
-            <h3 class="principle__h">I optimize for business metrics, not vanity metrics.</h3>
-            <p class="principle__p">Reach and CTR are diagnostics. The number that decides whether a campaign stays on is what the business actually banks.</p>
-          </div>
-          <div class="principle">
-            <h3 class="principle__h">Creative is usually the biggest growth lever.</h3>
-            <p class="principle__p">Targeting plateaus quickly. A genuinely new angle moves performance further than another audience test will.</p>
-          </div>
-          <div class="principle">
-            <h3 class="principle__h">Data drives every optimization decision.</h3>
-            <p class="principle__p">Two years in data analytics taught me to wait for signal rather than react to one bad day.</p>
-          </div>
-          <div class="principle">
-            <h3 class="principle__h">Testing never stops.</h3>
-            <p class="principle__p">Every winner decays. What the next test is matters as much as what the current winner is doing.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ AI WORKFLOW ============================ -->
-    <section class="section" id="ai">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">04 / DIFFERENTIATOR</p>
-          <h2>AI for ad creative, pages &amp; dashboards</h2>
-        </div>
-        <p class="ai__lead reveal">
-          I use AI to go from idea to live ad faster, and to keep reporting and busywork off my plate.
-          <b>More concepts, quicker tests, lower creative cost</b>, and the strategy still comes first.
-        </p>
-
-        <div class="ai-grid reveal">
-          <div class="ai-card">
-            <p class="ai-card__k">AI Ad Creative</p>
-            <h3 class="ai-card__h">Concepts in minutes, not days</h3>
-            <p class="ai-card__p">I make on-brand ad images with Claude Code and Nano Banana Pro. I can build a set of variations for cold-audience tests, so more angles reach buyers, sooner.</p>
-            <div class="ai-card__tools">
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Claude Code</span>
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Nano Banana Pro</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>Canva</span>
-            </div>
-          </div>
-
-          <!-- Ad creative showcase (swipeable carousel of real AI-made ads) -->
-          <div class="adshow">
-            <p class="adshow__label">Real ad creative, AI-made</p>
-            <div class="adshow__track" data-adshow>
-              <figure class="adshow__slide">
-                <img src="./assets/images/ad-giftyph.jpg" alt="Gifty PH ad creative: a personalized song gift" loading="lazy" style="object-position: 50% 25%;" />
-                <figcaption>Gifty PH: personalized gift ad</figcaption>
-              </figure>
-              <figure class="adshow__slide">
-                <img src="./assets/images/ad-purest-2.jpg" alt="The Purest Solutions ad creative: SPF for oily skin, benefits list" loading="lazy" />
-                <figcaption>The Purest Solutions: benefits list</figcaption>
-              </figure>
-              <figure class="adshow__slide">
-                <img src="./assets/images/ad-sbg.jpg" alt="Salveo Barley Grass ad creative: SBG On the Go product highlight" loading="lazy" />
-                <figcaption>SBG On the Go: product highlight</figcaption>
-              </figure>
-              <figure class="adshow__slide">
-                <img src="./assets/images/ad-petnc.jpg" alt="PetNC Natural Care ad creative: Adult Multi daily vitamin for dogs" loading="lazy" />
-                <figcaption>PetNC Natural Care: dog multivitamin</figcaption>
-              </figure>
-              <figure class="adshow__slide">
-                <img src="./assets/images/ad-glutac.jpg" alt="Gluta-C ad creative: intense whitening soap" loading="lazy" />
-                <figcaption>Gluta-C: intense whitening soap</figcaption>
-              </figure>
-            </div>
-            <div class="adshow__nav">
-              <button class="adshow__btn" type="button" data-adshow-prev aria-label="Previous ad creative">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-              </button>
-              <div class="adshow__dots" data-adshow-dots></div>
-              <button class="adshow__btn" type="button" data-adshow-next aria-label="Next ad creative">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <div class="ai-grid reveal" style="margin-top: var(--s-med);">
-          <div class="ai-card">
-            <p class="ai-card__k">AI Landing Pages</p>
-            <h3 class="ai-card__h">From brief to live page in hours</h3>
-            <p class="ai-card__p">I build landing pages with Manus and Claude Code, and localize ads for each market, so every audience lands on a page that carries the same angle as the ad.</p>
-            <div class="ai-card__tools">
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Manus</span>
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Claude Code</span>
-              <span class="chip">CRO structure</span>
-            </div>
-          </div>
-          <div class="ai-card">
-            <p class="ai-card__k">AI Dashboards &amp; Automation</p>
-            <h3 class="ai-card__h">Reporting and busywork, automated</h3>
-            <p class="ai-card__p">I build reporting dashboards and automate repetitive workflows with Claude Code, so weekly reports, lead routing, and account checks run themselves instead of eating my week.</p>
-            <div class="ai-card__tools">
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Claude Code</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="20" x2="5" y2="12"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="19" y1="20" x2="19" y2="15"/></svg>Dashboards</span>
-              <span class="chip">Workflow automation</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ SERVICES ============================ -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">05 / SERVICES</p>
-          <h2>How I can help</h2>
-        </div>
-        <div class="svc-grid reveal stagger">
-          <div class="svc"><p class="svc__n">01</p><h3 class="svc__h"><svg class="svc__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l8 5V5l-8 5H3z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>Meta Ads management</h3><p class="svc__p">Campaign strategy, build, and daily tuning on Facebook and Instagram, from ABO/CBO testing through scaling.</p></div>
-          <div class="svc"><p class="svc__n">02</p><h3 class="svc__h"><svg class="svc__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16l-6 8v5l-4 2v-7L4 5z"/></svg>Funnel &amp; landing pages</h3><p class="svc__p">Funnel setup and AI-built landing pages that match your ad from click to buy.</p></div>
-          <div class="svc"><p class="svc__n">03</p><h3 class="svc__h"><svg class="svc__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-6 10a1.5 1.5 0 0 0 1.3 2h13.4a1.5 1.5 0 0 0 1.3-2l-6-10V3"/><path d="M7 14h10"/></svg>Creative strategy &amp; testing</h3><p class="svc__p">Ad concepts, copy, and AI-made variations, all run through a clear testing plan.</p></div>
-          <div class="svc"><p class="svc__n">04</p><h3 class="svc__h"><svg class="svc__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email &amp; SMS marketing</h3><p class="svc__p">Klaviyo, Mailchimp, and PostScript flows and campaigns that keep buyers coming back.</p></div>
-          <div class="svc"><p class="svc__n">05</p><h3 class="svc__h"><svg class="svc__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="20" x2="5" y2="12"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="19" y1="20" x2="19" y2="15"/></svg>Tracking &amp; reporting</h3><p class="svc__p">Pixel and Conversions API setup, custom events, and a clear weekly report, often a live dashboard, on CPL, ROAS, and creative.</p></div>
-          <div class="svc"><p class="svc__n">06</p><h3 class="svc__h"><svg class="svc__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Automation</h3><p class="svc__p">ManyChat lead capture in Messenger and Zapier links between your tools, to save you hours.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ SKILLS ============================ -->
-    <section class="section" id="skills">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">06 / TOOLS</p>
-          <h2>Tools I work in</h2>
-        </div>
-        <div class="skills-grid reveal stagger">
-          <div class="skillset">
-            <p class="skillset__k">Ad platforms <span>/ 03</span></p>
-            <div class="chips">
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l8 5V5l-8 5H3z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>Meta Ads</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg>Google Ads</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5v-7z"/></svg>TikTok Ads</span>
-            </div>
-          </div>
-          <div class="skillset">
-            <p class="skillset__k">AI creative <span>/ 03</span></p>
-            <div class="chips">
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Claude Code</span>
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Nano Banana Pro</span>
-              <span class="chip chip--ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg>Manus</span>
-            </div>
-          </div>
-          <div class="skillset">
-            <p class="skillset__k">Email &amp; SMS <span>/ 03</span></p>
-            <div class="chips">
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Klaviyo</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Mailchimp</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>PostScript</span>
-            </div>
-          </div>
-          <div class="skillset">
-            <p class="skillset__k">Automation &amp; commerce <span>/ 03</span></p>
-            <div class="chips">
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 1 3.5 6.6L4 20l1.4-3.5A8 8 0 0 1 4 12z"/></svg>ManyChat</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Zapier</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Shopify</span>
-            </div>
-          </div>
-          <div class="skillset">
-            <p class="skillset__k">Technical <span>/ 08</span></p>
-            <div class="chips"><span class="chip">Funnel setup</span><span class="chip">Landing pages</span><span class="chip">Localization</span><span class="chip">A/B testing</span><span class="chip">Audience targeting</span><span class="chip">Instant Forms</span><span class="chip">Pixel &amp; CAPI</span><span class="chip">Dashboards</span></div>
-          </div>
-          <div class="skillset">
-            <p class="skillset__k">Workspace <span>/ 04</span></p>
-            <div class="chips">
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7V3z"/><path d="M14 3v4h4"/></svg>Notion</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4V4z"/></svg>Slack</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Google Workspace</span>
-              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>Canva</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ EXPERIENCE ============================ -->
-    <section class="section" id="experience">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">07 / EXPERIENCE</p>
-          <h2>Where I've worked</h2>
-        </div>
-
-        <div class="reveal">
-          <p class="xp-group-label">Present</p>
-
-          <div class="xp">
-            <div class="xp__when"><b>Jan 2026 to now</b>Remote Hong Kong</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/></svg><h3 class="xp__role">Marketing VA</h3></div>
-              <p class="xp__co">HK wellness brand</p>
-              <ul class="xp__pts">
-                <li>Upload Meta ads across the brand's market-level ad accounts.</li>
-                <li>Support the marketing team with day-to-day ad operations.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="xp">
-            <div class="xp__when"><b>Jan 2025 to now</b>Remote</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c2.5 2 4 5.5 4 9 0 2-.5 3.7-1.3 5L12 19l-2.7-3c-.8-1.3-1.3-3-1.3-5 0-3.5 1.5-7 4-9z"/><circle cx="12" cy="9" r="1.6"/><path d="M9 16l-3 5 1-5.5M15 16l3 5-1-5.5"/></svg><h3 class="xp__role">Owner</h3></div>
-              <p class="xp__co">My own brand</p>
-              <ul class="xp__pts">
-                <li>Own and run a gifting brand end to end: strategy, creative, and tracking.</li>
-                <li>2.31x average ROAS, best month 5.12x; a 2.98x, 60%-margin best-6-month stretch.</li>
-                <li>Built content systems to keep fresh creative coming.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="xp">
-            <div class="xp__when"><b>Jan 2026 to now</b>Remote · Philippines</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg><h3 class="xp__role">Media Buyer</h3></div>
-              <p class="xp__co">PH Aesthetic Clinic</p>
-              <ul class="xp__pts">
-                <li>Run Click-to-Messenger campaigns focused on sales inquiries and bookings.</li>
-                <li>28,696 conversations started across ₱656,692 in spend, at a ₱22.88 average cost per result.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="xp">
-            <div class="xp__when"><b>Jan 2026 to now</b>Remote · Philippines</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3z"/></svg><h3 class="xp__role">Media Buyer</h3></div>
-              <p class="xp__co">PH Eyebrow and Aesthetic Clinic</p>
-              <ul class="xp__pts">
-                <li>Run Click-to-Messenger campaigns for booking inquiries and engagement.</li>
-                <li>8,332 conversations started across ₱183,896 in spend, at a ₱22.07 average cost per result.</li>
-              </ul>
-            </div>
-          </div>
-
-          <p class="xp-group-label xp-group-label--past">Past</p>
-
-          <div class="xp">
-            <div class="xp__when"><b>April 2024 to December 2025</b>Remote · US</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/></svg><h3 class="xp__role">Marketing VA</h3></div>
-              <p class="xp__co">US tech company</p>
-              <ul class="xp__pts">
-                <li>Uploaded Meta ads following the account manager's campaign setup.</li>
-                <li>Prepared daily performance reports for an account spending $500K&ndash;$1M a month.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="xp">
-            <div class="xp__when"><b>2025</b>Remote · US</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l8 5V5l-8 5H3z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg><h3 class="xp__role">Media Buyer</h3></div>
-              <p class="xp__co">US Social Media Agency</p>
-              <ul class="xp__pts">
-                <li>Ran lead-gen campaigns on Meta Instant Forms and Messenger.</li>
-                <li>Built the ad setup, wrote copy, and tracked results with custom conversion events.</li>
-                <li>Set up ManyChat to capture leads in Messenger; sent weekly reports.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="xp">
-            <div class="xp__when"><b>2025</b>Remote</div>
-            <div>
-              <div class="xp__title"><svg class="xp__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-4 10 4-10 4-10-4z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg><h3 class="xp__role">Media Buyer</h3></div>
-              <p class="xp__co">Australian Client - Coaching Niche</p>
-              <ul class="xp__pts">
-                <li>Ran paid social and lead-gen for a coaching brand.</li>
-                <li>Handled campaign setup, optimization, and reporting.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ ABOUT ============================ -->
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="section-idx">08 / ABOUT</p>
-          <h2>About me</h2>
-        </div>
-        <div class="about__grid reveal">
-          <div>
-            <p class="about__lead">
-              I build ad systems that bring in leads, lift sales, and turn a
-              <span class="accent">profit</span>, with a data analyst's eye for what's actually working.
-            </p>
-          </div>
-          <div class="about__body">
-            <p>
-              I spent two years as a data analyst and moved into media buying because I wanted to turn the
-              numbers into decisions, not just reports. For about a year I did both, which is where the
-              habit of reading an ad account like a dataset came from. Two years into media buying now, my
-              main work is Meta Ads on Facebook and Instagram. I run my own profitable brand and clinic accounts
-              end to end, have supported Meta ad operations for accounts spending $500K–$1M a month, and
-              I also handle email, ad creative, and funnels for
-              service businesses, eCommerce brands, and content agencies here at home and in the US.
-            </p>
-            <p>
-              That analyst background means I lean on the numbers and test often, letting the data pick the
-              winners. Now I use AI, specifically Claude Code, to build dashboards, automations, ad images,
-              and landing pages, so I can test more ideas and report faster. I'm currently looking for my
-              next role in media buying or marketing.
-            </p>
-            <div class="about__meta">
-              <span class="tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="20" x2="5" y2="12"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="19" y1="20" x2="19" y2="15"/></svg>Data analyst → media buyer</span>
-              <span class="tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>Philippines · Remote</span>
-              <span class="tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>He/Him</span>
-              <span class="tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>2 yrs paid social</span>
-              <span class="tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Meta · Google · TikTok</span>
-            </div>
-            <div class="creds">
-              <p class="creds__k">Certifications</p>
-              <ul class="creds__list">
-                <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/N67XA3YG554N" target="_blank" rel="noopener">Google Data Analytics <span class="creds__by">Google · Coursera</span></a></li>
-                <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/WPGAJW8FEV9T" target="_blank" rel="noopener">IT Automation with Python <span class="creds__by">Google · Coursera</span></a></li>
-                <li><a href="https://www.credly.com/badges/af4fe579-f8e5-46a4-9ba2-4103f9627e4c/public_url" target="_blank" rel="noopener">Power Platform Fundamentals (PL-900) <span class="creds__by">Microsoft</span></a></li>
-                <li><a href="https://www.linkedin.com/learning/certificates/c7a9e83acd36bcb149346a20ab7351d1f396eb32b3c8e33f8004121a4d533603" target="_blank" rel="noopener">Career Essentials in Data Analysis <span class="creds__by">Microsoft · LinkedIn</span></a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ CONTACT ============================ -->
-    <section class="section contact" id="contact">
-      <div class="wrap contact__inner">
-        <div class="contact__media reveal" aria-hidden="true">
-          <img class="contact__portrait" src="./assets/images/neil-hero.webp"
-               alt="" width="660" height="796" loading="lazy" />
-        </div>
-        <p class="eyebrow reveal">Contact</p>
-        <h2 class="reveal">Let's make your ad spend <span class="accent">profitable.</span></h2>
-        <p class="contact__sub reveal">
-          I'm looking for my next role in media buying or marketing: freelance, contract, or full-time.
-          If you need someone who moves fast and works from the numbers, let's talk.
-        </p>
-        <div class="contact__cta reveal">
-          <a class="btn btn--primary" href="mailto:neilangelomartinez@gmail.com">Email me <span class="arw">↗</span></a>
-          <a class="btn" href="https://drive.google.com/file/d/1ukwgBs5nPKJeJg_sbQviEwwuu7FX-N4s/view?usp=sharing" target="_blank" rel="noopener">View résumé <span class="arw">↗</span></a>
-        </div>
-        <div class="contact__list reveal">
-          <a href="mailto:neilangelomartinez@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>neilangelomartinez@gmail.com</a>
-          <a href="tel:+639274021199"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 3h3.2a1 1 0 0 1 1 .8c.2 1 .5 2 .9 2.9a1 1 0 0 1-.25 1.1L8 9.2a14 14 0 0 0 6 6l1.4-1.35a1 1 0 0 1 1.1-.2c.9.4 1.9.7 2.9.9a1 1 0 0 1 .8 1V19a1 1 0 0 1-1.1 1A16.5 16.5 0 0 1 4.5 4.1 1 1 0 0 1 4.5 3z"/></svg>+63 927 402 1199</a>
-          <a href="https://bit.ly/neilmartinez-linkedin" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>LinkedIn ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============================ STICKY MOBILE CTA ============================ -->
-  <div class="mobile-cta" data-mobile-cta>
-    <a class="btn btn--primary" href="mailto:neilangelomartinez@gmail.com">Email me</a>
-    <a class="btn" href="https://drive.google.com/file/d/1ukwgBs5nPKJeJg_sbQviEwwuu7FX-N4s/view?usp=sharing" target="_blank" rel="noopener">Résumé</a>
-  </div>
-
-  <!-- ============================ FOOTER ============================ -->
-  <footer class="footer">
-    <p>© <span data-year>2026</span> Neil Angelo Martinez</p>
-    <div class="socials">
-      <a href="https://bit.ly/neilmartinez-linkedin" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>LinkedIn</a>
-      <a href="mailto:neilangelomartinez@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
-      <a href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>Back to top</a>
+    <div class="portrait">
+      <svg viewBox="0 0 600 600" aria-hidden="true"><g id="rings"></g></svg>
+      <img src="assets/images/neil-hero.webp" alt="Neil Martinez" width="660" height="796" fetchpriority="high">
+      <div class="caption" aria-hidden="true">Manila <span id="time">UTC +8</span></div>
     </div>
-  </footer>
-
-  <script src="./assets/js/script.js"></script>
+  </section>
+  <dl class="numbers wrap" aria-label="Campaign results">
+    <div><dt>Ad impressions</dt><dd>975M<em>+</em></dd></div>
+    <div><dt>Campaign purchases</dt><dd>259K</dd></div>
+    <div><dt>Best monthly ROAS · own brand</dt><dd>5.12<em>×</em></dd></div>
+  </dl>
+  <section class="block wrap" id="work">
+    <div class="label">01 / Selected work</div>
+    <h2>From reports to campaigns.</h2>
+    <article class="case">
+      <div>
+        <div class="label">Performance marketing</div>
+        <h3>What did each peso earn?</h3>
+        <p>Running ads for my own e-commerce brand meant balancing growth with profit. I tested creatives, scaled campaigns and tracked ad spend against sales. The best month reached 5.12× return on ad spend, but the average was a more useful starting point for budgeting.</p>
+        <details><summary>How I evaluated performance</summary><p>A peso spent on ads brought in ₱2.31 in sales on average. I compared that revenue with operating costs to check the profit margin before raising the budget.</p></details>
+      </div>
+      <figure class="chart">
+        <figcaption>Own brand <span>Meta Ads</span></figcaption>
+        <div class="bar"><span>Average ROAS</span> 2.31×</div><div class="track"></div>
+        <div class="bar"><span>Best month</span> 5.12×</div><div class="track best"></div>
+        <div class="totals">₱1.44M spend &nbsp; / &nbsp; ₱3.34M in sales</div>
+      </figure>
+    </article>
+    <article class="case creative" id="ai">
+      <div class="creative-copy">
+        <div class="label">AI creative showcase</div>
+        <h3>One concept, three crops.</h3>
+        <p>I’ve created AI influencers, product images and video ads. For this AI-generated concept, a fictional calamansi drink takes center stage. Switch formats to see how much room the packaging and fruit need.</p>
+        <div role="group" aria-label="Preview ad aspect ratio" class="choices">
+          <button aria-pressed="true" data-ratio="1.5">3:2</button>
+          <button aria-pressed="false" data-ratio="1">1:1</button>
+          <button aria-pressed="false" data-ratio="0.5625">9:16</button>
+        </div>
+      </div>
+      <figure class="preview"><img fetchpriority="low" src="assets/images/dayoff.jpg" alt="Fictional dayoff beverage can with calamansi and green leaves" width="1280" height="854"></figure>
+    </article>
+    <div class="projects">
+      <a href="https://github.com/neilangelomartinez/cyclistic-bike-sharing"><span class="label">Data analytics / Case study</span><h3>Cyclistic <span aria-hidden="true">↗</span></h3><p>How do casual riders and annual members use a Chicago bike-share service differently?</p></a>
+      <a href="https://github.com/neilangelomartinez/olist-ecommerce-analysis"><span class="label">Data analytics / Power BI</span><h3>Olist <span aria-hidden="true">↗</span></h3><p>How can Power BI bring e-commerce sales and customer data into a single report?</p></a>
+    </div>
+  </section>
+  <section class="block wrap" id="tools">
+    <div class="label">02 / Open source</div>
+    <h2>Tools for launch day.</h2>
+    <div class="apps">
+      <article>
+        <div class="demo utm">
+          <label for="source">Try a campaign source</label>
+          <input id="source" type="text" value="Research &amp; Development" maxlength="65" spellcheck="false">
+          <output for="source" id="url">?utm_source=Research+%26+Development</output>
+        </div>
+        <h3>UTMKit</h3>
+        <p>Build tracking URLs and check them for missing values or duplicate parameters. Try a plus sign in the example above.</p>
+        <div class="links"><a class="button" href="/utmkit/">Open UTMKit <span aria-hidden="true">↗</span></a><a class="textlink" href="https://github.com/neilangelomartinez/utmkit">Source code <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article>
+        <div class="demo inspect">
+          <div class="sample"><img src="assets/images/dayoff.jpg" fetchpriority="low" alt="Example ad crop"><div id="frame"></div></div>
+          <div><span class="label">Ad preview</span><strong>4:5</strong><button aria-pressed="true" id="safe">Show guides</button></div>
+        </div>
+        <h3>Creative Inspector</h3>
+        <p>Check ad dimensions and file details before uploading. Preview a sample crop above or inspect your own files locally.</p>
+        <div class="links"><a class="button" href="/creative-inspector/">Open Inspector <span aria-hidden="true">↗</span></a><a class="textlink" href="https://github.com/neilangelomartinez/creative-inspector">Source code <span aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+    <a class="activity" href="https://github.com/neilangelomartinez?tab=overview#contributions">
+      <span>GitHub activity</span><span id="event">View contributions on GitHub</span><span aria-hidden="true">↗</span>
+    </a>
+  </section>
+  <section class="block wrap" id="about">
+    <div class="label">03 / About me</div>
+    <div class="about">
+      <div><h2>Hi, I’m Neil.</h2>
+        <p>I started out as a data analyst. When I moved into performance marketing, I got to test my own ideas through ad campaigns, landing pages and creative experiments.</p>
+        <p>Now I’m learning to build software for the parts of that work I keep repeating. My first exercise was a tracking link that broke when a campaign source contained an ampersand.</p>
+        <a class="textlink" href="https://drive.google.com/file/d/1ukwgBs5nPKJeJg_sbQviEwwuu7FX-N4s/view?usp=sharing">View résumé <span aria-hidden="true">↗</span></a>
+      </div>
+      <dl id="skills">
+        <div><dt>Marketing</dt><dd>Meta Ads, TikTok Ads, Google Ads, Shopify</dd></div>
+        <div><dt>Analytics</dt><dd>Power BI, Python, Meta Pixel, Conversions API</dd></div>
+        <div><dt>Creative &amp; automation</dt><dd>Nano Banana Pro, Manus, Klaviyo, Zapier</dd></div>
+        <div><dt>Development</dt><dd>JavaScript, TypeScript, Codex, Antigravity, Git</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer id="contact" class="wrap">
+  <div class="label">04 / Contact</div>
+  <h2>Let’s work together.</h2>
+  <a class="email" href="mailto:neilangelomartinez@gmail.com">neilangelomartinez@gmail.com ↗</a>
+  <div class="foot"><span>Neil Martinez · Philippines</span><a href="https://www.linkedin.com/in/neilangelomartinez/">LinkedIn ↗</a><a href="https://github.com/neilangelomartinez">GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+</footer>
 </body>
 </html>

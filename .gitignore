@@ -5,3 +5,6 @@
 IMG_*.jpg
 hero image.svg
 updated hero image.svg
+
+# Local browser QA and snapshots
+/.qa/
