@@ -1,14 +1,5 @@
-# Portfolio design guide
+# Neil Martinez portfolio
 
-Keep the page focused on what Neil has done, what he builds and how to contact him. Distinguish self-reported performance from estimates and label concept artwork as illustrative.
+Use the original light reporting layout, Space Grotesk headings and Space Mono labels. Keep the background #f7f8fa, white surfaces, ink #111827 and the original #2563eb blue for emphasis. Use the dark theme tokens for the optional dark view. Preserve the blue dot favicon.
 
-## Visual system
-
-- Charcoal background `#0c1010`, warm off-white text `#f0f3ec`, secondary text `#b5bdb8`.
-- Green `#b4f795` for primary actions and the hero accent. Gold `#ffdf87` outlines keyboard focus.
-- Manrope for headlines, controls and prose. IBM Plex Mono for small labels, time and generated URLs.
-- Content spans a maximum of 1180 pixels. At 780 pixels and below, paired features become a single column.
-
-## Interaction
-
-The hero artwork settles after a brief entrance. Honor reduced motion and keep text visible without waiting for animation. Use native links, buttons and disclosure controls. Every preview control must work without a mouse. Keep project demos independent of analytics or external APIs.
+Keep results beside their redacted reports. Separate new concept ads from historical performance. Give each screenshot descriptive alternative text and keyboard access to the full-size image. Keep the hero portrait, KPI grid and original section rhythm.

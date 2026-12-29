@@ -17,12 +17,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Visit http://127.0.0.1:8000/. The full apps are separate Pages projects served at /utmkit/ and /creative-inspector/ on the public site.
 
-## How it works
+## Portfolio
 
-The portfolio uses HTML, CSS and JavaScript with no build dependencies. The project demos run locally. A read-only call to the public GitHub Events API finds recent pushes to these projects. The link to my GitHub profile works when the API is unavailable.
+The site uses plain HTML, CSS and JavaScript. GitHub Pages publishes from main. The three campaign reports link to their original redacted images. Check the report dialogs, theme switcher, menu and creative gallery on mobile and desktop.
 
-The existing GitHub Pages workflow publishes the site from the main branch. To check changes before publishing, test the mobile menu, ad crop controls, UTM preview and guide toggle. Check the keyboard tab order, responsive layout, reduced-motion setting and external links.
-
-## Credits
-
-The Dayoff drink image is an AI-generated example for a fictional campaign. The portrait and professional information belong to Neil Martinez. Manrope and IBM Plex Mono are served locally under their respective [Manrope](assets/fonts/manrope-license.txt) and [Plex](assets/fonts/plex-license.txt) licenses.
+The Gifty PH examples are new AI-generated concepts for a personalized song brand. [Inspect both ads](https://neilangelomartinez.github.io/creative-inspector/?demo=gifty). The local site expects the Creative Inspector deployment at /creative-inspector/ for the two example images. Historical campaign metrics are independent of these concepts.
