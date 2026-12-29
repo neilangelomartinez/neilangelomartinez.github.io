@@ -19,7 +19,7 @@
 .concepts img { object-fit:contain; }
 .concepts[data-frame="square"] img { aspect-ratio:1; }
 .concepts[data-frame="portrait"] img { aspect-ratio:9/16; }
-.playground small, .link-lab label, .activity-entry time, #pr-state {
+.playground small, .link-lab label, .activity-entry time, .contribution-type {
   display:block; font: 12px/1.6 var(--ff-mono); color:var(--text-secondary);
 }
 .playground small { margin-top:14px; min-height:3.2em; }
@@ -34,8 +34,9 @@
 .contributions .project-actions { justify-content:space-between; margin:0 0 18px; }
 .activity-entry { display:grid; grid-template-columns: 140px 1fr; gap:16px; border-top:1px solid var(--line); padding:22px 0; }
 .activity-entry p { color:var(--text-secondary); max-width:74ch; margin:6px 0; }
-.activity-entry time { padding-top:4px; }
-#pr-state { color:var(--accent); }
+.activity-entry time, .contribution-type { padding-top:4px; }
+.merge-summary { display:flex; align-items:center; flex-wrap:wrap; gap:8px 14px; margin-bottom:18px; color:var(--text-secondary); font-size:14px; }
+.contribution-type { color:var(--accent); }
 #work .shot__cap { font-size:12px; }
 #work .browser__img img { width:120%; max-width:none; }
 

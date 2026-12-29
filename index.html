@@ -27,7 +27,7 @@
 
   <!-- ?v= is bumped on each redesign stage so QA never sees a cached stylesheet -->
   <link rel="stylesheet" href="./assets/css/style.css?v=14" />
-  <link rel="stylesheet" href="./assets/css/projects.css?v=13" />
+  <link rel="stylesheet" href="./assets/css/projects.css?v=14" />
   <noscript><style>
     .reveal, .stagger > * { opacity:1; transform:none }
     .nav__tools, .mobile-cta, .adshow__nav { display:none }
@@ -277,22 +277,41 @@
             <h3 class="case__title">Open-source contributions</h3>
             <a class="inline" href="https://github.com/neilangelomartinez?tab=overview">GitHub activity ↗</a>
           </div>
-          <div class="activity-entry" id="contrideck">
+          <p class="merge-summary"><span class="chip chip--ai">5 merged PRs</span> <span>5 projects · <time datetime="2026-12-29">29 Dec 2026</time></span></p>
+          <div class="activity-entry" id="autoxgb">
+            <span class="contribution-type">Forecasting</span>
             <div>
-              <span class="chip chip--ai">Merged</span>
-              <time datetime="2026-12-29">29 Dec 2026</time>
-            </div>
-            <div>
-              <h4><a class="inline" href="https://github.com/SiddheshCodes4554/ContriDeck/pull/20">ContriDeck · Pull request #20 ↗</a></h4>
-              <p>How can three merges across eight imported pull requests mean a 75% merge rate? I wrote a README example showing that only four were complete, so the calculation is 3 ÷ 4.</p>
-              <a class="inline" href="https://github.com/SiddheshCodes4554/ContriDeck/pull/20#pullrequestreview-6540186033">Read the maintainer’s review ↗</a>
+              <h4><a class="inline" href="https://github.com/esploro-group/autoxgb/pull/676">AutoXGB #676 ↗</a></h4>
+              <p>I added a seasonal option for scoring forecasts. For daily data, you can now score errors against a weekly baseline that uses the same weekday from the previous week.</p>
             </div>
           </div>
-          <div class="activity-entry">
-            <time datetime="2026-12-29">29 Dec 2026</time>
-            <div><h4><a class="inline" href="https://github.com/sricharanreddycheruku/ml-failure-lab/pull/177">ML Failure Lab · Pull request #177 ↗</a></h4>
-              <p>I added two runnable CSV examples and tests that catch missing, extra and repeated IDs and mismatched labels. Three prediction rows cover just one of the two expected IDs.</p>
-              <span id="pr-state">Open for review · checked 29 Dec 2026</span>
+          <div class="activity-entry" id="composa-kit">
+            <span class="contribution-type">TypeScript</span>
+            <div>
+              <h4><a class="inline" href="https://github.com/malik-mueez/composa-kit/pull/50">Composa Kit #50 ↗</a></h4>
+              <p>I moved chart calculations into a standalone TypeScript module and added five tests for point selection, CSV escaping and trend lines. Existing imports still work.</p>
+            </div>
+          </div>
+          <div class="activity-entry" id="ml-failure-lab">
+            <span class="contribution-type">ML validation</span>
+            <div>
+              <h4><a class="inline" href="https://github.com/sricharanreddycheruku/ml-failure-lab/pull/177">ML Failure Lab #177 ↗</a></h4>
+              <p>I added passing and failing CSV examples so users can try the prediction checker and see how it catches missing, duplicate or unexpected IDs and incorrect labels.</p>
+            </div>
+          </div>
+          <div class="activity-entry" id="smart-link-intelligence">
+            <span class="contribution-type">Maps</span>
+            <div>
+              <h4><a class="inline" href="https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/223">Smart Link Intelligence #223 ↗</a></h4>
+              <p>I removed duplicate SVG paths so the map highlights North America and Europe and responds when visitors hover over those regions.</p>
+            </div>
+          </div>
+          <div class="activity-entry" id="contrideck">
+            <span class="contribution-type">Documentation</span>
+            <div>
+              <h4><a class="inline" href="https://github.com/SiddheshCodes4554/ContriDeck/pull/20">ContriDeck #20 ↗</a></h4>
+              <p>My first merged PR explained why three merges out of eight imported pull requests can show a 75% merge rate. Only four were complete, so the calculation is 3 ÷ 4.</p>
+              <a class="inline" href="https://github.com/SiddheshCodes4554/ContriDeck/pull/20#pullrequestreview-6540186033">Read the maintainer’s review ↗</a>
             </div>
           </div>
           <div class="activity-entry">
@@ -735,6 +754,6 @@
     <div class="report-image" tabindex="0" role="region" aria-label="Scroll to view the complete report"><img alt="" /></div>
   </dialog>
   <script src="./assets/js/script.js?v=14"></script>
-  <script src="./assets/js/projects.js?v=13"></script>
+  <script src="./assets/js/projects.js?v=14"></script>
 </body>
 </html>

@@ -41,22 +41,4 @@
   name.disabled = false;
   name.addEventListener('input', updatePreview);
   updatePreview();
-
-  // Read only public PR metadata when this section comes into view.
-  const status = document.querySelector('#pr-state');
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      if (!entries.some(entry => entry.isIntersecting)) return;
-      observer.disconnect();
-      fetch('https://api.github.com/repos/sricharanreddycheruku/ml-failure-lab/pulls/177',
-        { credentials: 'omit', referrerPolicy: 'no-referrer' })
-        .then(response => response.ok ? response.json() : null)
-        .then(pr => {
-          if (pr?.user?.login !== 'neilangelomartinez') return;
-          status.textContent = pr.merged_at ? 'Merged' : pr.state === 'closed' ? 'Closed' : 'Open for review';
-        })
-        .catch(() => {}); // Keep the dated submission when offline or rate-limited.
-    });
-    observer.observe(status);
-  }
 })();
