@@ -22,3 +22,7 @@ Visit http://127.0.0.1:8000/. The full apps are separate Pages projects served a
 The site uses plain HTML, CSS and JavaScript. GitHub Pages publishes from main. The three campaign reports link to their original redacted images. Check the report dialogs, theme switcher, menu and creative gallery on mobile and desktop.
 
 The Gifty PH examples are new AI-generated concepts for a personalized song brand. [Inspect both ads](https://neilangelomartinez.github.io/creative-inspector/?demo=gifty). The local site expects the Creative Inspector deployment at /creative-inspector/ for the two example images. Historical campaign metrics are independent of these concepts.
+
+The [projects section](https://neilangelomartinez.github.io/#projects) includes an in-browser crop comparison and a sample tracking URL. No campaign names leave the page. When the contribution entry becomes visible, the site reads the public status of [ML Failure Lab #177](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/177) from GitHub without credentials. If unavailable, it keeps the dated status in the HTML.
+
+The dashboard image comes from my [Olist Power BI project](https://github.com/neilangelomartinez/olist-ecommerce-analysis). Clinic figures are full report totals, including periods before January 2026. They count Messenger conversations. The reports do not establish how many bookings followed.
