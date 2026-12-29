@@ -2,16 +2,20 @@
   const controls = document.querySelector('.demo-controls');
   const captions = {
     original: 'Originals · 4:5 anniversary and 1:1 Mama',
-    square: '1:1 center crop · Check the anniversary headline and offer.',
-    portrait: '4:5 center crop · Check the sides of the Mama ad.'
+    square: 'Square · 1:1 with the full artwork visible',
+    portrait: 'Portrait · 4:5 with the full artwork visible'
   };
+  const concepts = document.querySelector('.concepts');
+  concepts.querySelectorAll('img').forEach(image => {
+    image.parentElement.style.setProperty('--artwork', `url("${image.src}")`);
+  });
   controls.hidden = false;
   controls.querySelectorAll('button').forEach(button => {
     button.addEventListener('click', () => {
       const crop = button.dataset.crop;
       controls.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-pressed', 'true');
-      document.querySelector('.concepts').dataset.frame = crop;
+      concepts.dataset.frame = crop;
       document.querySelector('#crop-note').textContent = captions[crop];
     });
   });
