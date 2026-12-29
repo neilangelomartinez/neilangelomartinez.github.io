@@ -247,7 +247,7 @@ main:focus:not(:focus-visible),
 .nav__links a[aria-current="location"] { color: var(--accent); }
 .nav__tools { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 
-/* Sticky mobile CTA (phones only; hidden until past hero and over contact) */
+/* Sticky mobile CTA (phones only; hidden over hero, about and contact) */
 .mobile-cta { display: none; }
 @media (max-width: 720px) {
   .mobile-cta {
@@ -407,13 +407,13 @@ main:focus:not(:focus-visible),
 .about__grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: var(--s-wide); align-items: start; }
 .about__grid > * { min-width: 0; }
 .about__lead {
+  text-wrap: pretty;
   font-size: clamp(20px, 2.6vw, 30px);
   line-height: 1.3; letter-spacing: -0.02em;
   color: var(--text-display); font-weight: 500;
 }
-.about__lead .accent { color: var(--accent); }
 .about__body p { color: var(--text-secondary); margin-bottom: 16px; font-size: 16px; }
-.about__meta { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
+.about__meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
 .tag {
   display: inline-flex; align-items: center; gap: 6px;
   font-family: var(--ff-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
@@ -813,17 +813,23 @@ main:focus:not(:focus-visible),
 /* ================================================================
    CREDENTIALS (folded into About)
    ================================================================ */
-.creds { margin-top: var(--s-wide); border-top: 1px solid var(--line); padding-top: 20px; }
-.creds__k {
-  font-family: var(--ff-mono); font-size: 11px;
-  letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--text-tertiary); margin-bottom: 14px;
+.creds { margin-top: 20px; border-block: 1px solid var(--line-strong); }
+.creds summary {
+  display: flex; align-items: center; justify-content: space-between;
+  min-height: 52px; cursor: pointer; list-style: none;
+  color: var(--text-display); font-weight: 500;
 }
-.creds__list { display: grid; gap: 10px; }
+.creds summary::-webkit-details-marker { display: none; }
+.creds summary::after {
+  content: ""; width: 9px; height: 9px; margin-right: 5px;
+  border: solid var(--accent); border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.creds[open] summary::after { transform: rotate(225deg); }
 .creds__list a {
-  display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;
+  display: flex; flex-direction: column; gap: 3px; padding: 10px 0;
+  border-top: 1px solid var(--line); scroll-margin-block: 90px;
   font-size: 15px; color: var(--text-primary);
-  transition: color var(--tr);
 }
 .creds__list a:hover { color: var(--accent); }
 .creds__by {
@@ -897,7 +903,12 @@ main:focus:not(:focus-visible),
   .kpi { grid-column: span 2; }
   .kpi:nth-child(4),
   .kpi:nth-child(5) { grid-column: span 3; }
-  .about__grid { grid-template-columns: 1fr; }
+  #about .section-head { margin-bottom: 22px; }
+  .about__grid { grid-template-columns: 1fr; gap: 14px; }
+  .about__body p { line-height: 1.55; }
+  .about__meta { gap: 6px; }
+  .about__meta .tag { padding: 6px 9px; letter-spacing: 0.04em; }
+  .creds { margin-top: 16px; }
   .case__body { grid-template-columns: 1fr; }
   .case__narrative { border-right: none; border-bottom: 1px solid var(--line); }
   .ai-grid, .skills-grid { grid-template-columns: 1fr; }
@@ -975,6 +986,7 @@ main:focus:not(:focus-visible),
 
   .xp { grid-template-columns: 1fr; gap: 12px; }
   .section { padding-block: 60px; }
+  #about { padding-block: 32px; }
   .ai-card { padding: 22px 20px; }
   .shot__cap { font-size: 10.5px; }
 }

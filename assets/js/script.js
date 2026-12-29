@@ -270,61 +270,27 @@ const prefersReducedMotion = () => REDUCED_MOTION_QUERY.matches;
   }, { passive: true });
 })();
 
-/* ---------- Sticky mobile CTA: hidden until past hero and over contact ---------- */
+/* Keep the sticky buttons clear of the hero, credentials and contact links. */
 (function mobileCta() {
   const bar = document.querySelector('[data-mobile-cta]');
-  const hero = document.querySelector('.hero');
-  const contact = document.querySelector('#contact');
   if (!bar) return;
-
-  let heroInView = Boolean(hero);
-  let contactInView = false;
-
-  const sync = () => {
-    const hidden = heroInView || contactInView;
+  const sections = Array.from(document.querySelectorAll('.hero, #about, #contact'));
+  function sync() {
+    const hidden = sections.some(section => {
+      const rect = section.getBoundingClientRect();
+      return rect.bottom >= 0 && rect.top <= window.innerHeight;
+    });
     bar.classList.toggle('hidden', hidden);
     bar.setAttribute('aria-hidden', String(hidden));
     if ('inert' in bar) bar.inert = hidden;
-  };
-
-  const measureInitial = () => {
-    const vh = window.innerHeight || document.documentElement.clientHeight;
-    if (hero) {
-      const hr = hero.getBoundingClientRect();
-      heroInView = hr.bottom > 64 && hr.top < vh;
-    }
-    if (contact) {
-      const cr = contact.getBoundingClientRect();
-      contactInView = cr.top < vh && cr.bottom > 0;
-    }
-    sync();
-  };
-
-  measureInitial();
-
-  if (!('IntersectionObserver' in window)) {
-    window.addEventListener('scroll', measureInitial, { passive: true });
-    return;
   }
-
-  if (hero) {
-    const heroIO = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        heroInView = e.isIntersecting;
-        sync();
-      });
-    }, { threshold: 0.05 });
-    heroIO.observe(hero);
-  }
-
-  if (contact) {
-    const contactIO = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        contactInView = e.isIntersecting;
-        sync();
-      });
-    }, { threshold: 0.1 });
-    contactIO.observe(contact);
+  sync();
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(sync);
+    sections.forEach(section => observer.observe(section));
+  } else {
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
   }
 })();
 
