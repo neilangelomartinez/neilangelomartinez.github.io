@@ -16,26 +16,9 @@
 }
 .demo-controls button[aria-pressed="true"] { color:white; background:#2563eb; }
 .demo-controls button:hover { box-shadow:inset 0 0 0 1px var(--accent); }
-.concepts { aspect-ratio: 8/5; }
-/* Preserve the complete creative. Only the blurred backdrop fills the frame. */
-.concepts a {
-  position:relative;
-  isolation:isolate;
-  overflow:hidden;
-  border-radius:var(--radius-md);
-}
 .concepts img { object-fit:contain; }
-.concepts[data-frame="square"] a:first-child::before,
-.concepts[data-frame="portrait"] a:last-child::before {
-  content:"";
-  position:absolute;
-  inset:-12%;
-  z-index:-1;
-  background:var(--artwork) center / cover;
-  filter:blur(12px);
-}
 .concepts[data-frame="square"] img { aspect-ratio:1; }
-.concepts[data-frame="portrait"] img { aspect-ratio:4/5; }
+.concepts[data-frame="portrait"] img { aspect-ratio:9/16; }
 .playground small, .link-lab label, .activity-entry time, #pr-state {
   display:block; font: 12px/1.6 var(--ff-mono); color:var(--text-secondary);
 }
