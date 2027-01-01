@@ -23,6 +23,6 @@ The site uses plain HTML, CSS and JavaScript. GitHub Pages publishes from main. 
 
 The Gifty PH examples are new AI-generated concepts for a personalized song brand. [Inspect both ads](https://neilangelomartinez.github.io/creative-inspector/?demo=gifty). The local site expects the Creative Inspector deployment at /creative-inspector/ for the two example images. Historical campaign metrics are independent of these concepts.
 
-The [projects section](https://neilangelomartinez.github.io/#projects) includes an in-browser comparison of original, square (1:1) and portrait (9:16) ad files and a sample tracking URL. No campaign names leave the page. The [contributions section](https://neilangelomartinez.github.io/#contributions) links directly to five merged pull requests. It makes no GitHub API calls.
+The [projects section](https://neilangelomartinez.github.io/#projects) includes an in-browser comparison of original, square (1:1) and portrait (9:16) ad files and a sample tracking URL. No campaign names leave the page. The [contributions section](https://neilangelomartinez.github.io/#contributions) groups merged pull requests by project and links to each change on GitHub. It makes no GitHub API calls.
 
 The dashboard image comes from my [Olist Power BI project](https://github.com/neilangelomartinez/olist-ecommerce-analysis). Clinic figures are full report totals, including periods before January 2026. They count Messenger conversations. The reports do not establish how many bookings followed.
